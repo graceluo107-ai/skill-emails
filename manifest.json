@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-emails",
+  "skills": [
+    {
+      "folder": "emails",
+      "name": "emails",
+      "description": "When the user wants to create or optimize an email sequence, drip campaign, automated email flow, or lifecycle email program. Also use when the user mentions \"email sequence,\" \"drip campaign,\" \"nurture sequence,\" \"onboarding emails,\" \"welcome sequence,\" \"re-engagement emails,\" \"email automation,\" \"lifecycle emails,\" \"trigger-based emails,\" \"email funnel,\" \"email workflow,\" \"what emails should I send,\" \"welcome series,\" or \"email cadence.\" Use this for any multi-email automated flow. Emails avoid AI tells like 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and fake 'Re:' subject lines. For cold outreach and outbound sequences, see cold-email. For in-app onboarding, see onboarding.",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "bytes": 7471,
+          "sha256": "b90182c8b6edbb866ef82ad022db3d2fe8598e7329469117fb39edd9ab069f67"
+        },
+        {
+          "path": "references/copy-guidelines.md",
+          "bytes": 2332,
+          "sha256": "02f08897e4aa99ecc4ec1893d61d0c26d0c5e62e09af26f175087455e9b68e01"
+        },
+        {
+          "path": "references/email-types.md",
+          "bytes": 14250,
+          "sha256": "a5dd4f0555a7b21d2ff426948d15657825b9d16265652563f5e272d2e1879bfd"
+        },
+        {
+          "path": "references/sequence-templates.md",
+          "bytes": 3909,
+          "sha256": "f8f318f10e29abcd009cbee29e2bd178981d96c973099b508d30af6c10ab8d79"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 11548,
+          "sha256": "8709631cc21717d17db9bb7e787ea44768d77182daf9846de8718a2ae7433b91"
+        },
+        {
+          "path": "UPSTREAM-LICENSE.txt",
+          "bytes": 1069,
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        }
+      ],
+      "licenses": [
+        "UPSTREAM-LICENSE.txt"
+      ]
+    }
+  ]
+}
